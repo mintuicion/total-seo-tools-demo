@@ -1,0 +1,1163 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Total SEO 0.18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: fr_FR\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: total-seo-tools-demo/src/Addon.php:192
+msgid "%1$s needs the Total SEO plugin (version %2$s or later) to be installed and active. Until then it does nothing."
+msgstr "%1$s nécessite l’extension Total SEO (version %2$s ou ultérieure) installée et activée. D’ici là, il ne fait rien."
+
+#: total-seo-tools-demo/src/Admin/SnippetsPage.php:31
+msgid "Run everywhere"
+msgstr "Exécuter partout"
+
+#: total-seo-tools-demo/src/Admin/SnippetsPage.php:32
+msgid "Run on the public site only"
+msgstr "Exécuter uniquement sur le site public"
+
+#: total-seo-tools-demo/src/Admin/SnippetsPage.php:33
+msgid "Run in the dashboard only"
+msgstr "Exécuter uniquement dans l’administration"
+
+#: total-seo-tools-demo/src/Admin/SnippetsPage.php:34
+msgid "Header (before </head>)"
+msgstr "En-tête (avant </head>)"
+
+#: total-seo-tools-demo/src/Admin/SnippetsPage.php:35
+msgid "Right after <body>"
+msgstr "Juste après <body>"
+
+#: total-seo-tools-demo/src/Admin/SnippetsPage.php:36
+msgid "Footer (before </body>)"
+msgstr "Pied de page (avant </body>)"
+
+#: total-seo-tools-demo/src/Admin/SnippetsPage.php:37
+msgid "Shortcode [tseo_snippet id=\"…\"]"
+msgstr "Shortcode [tseo_snippet id=\"…\"]"
+
+#: total-seo-tools-demo/src/Admin/SnippetsPage.php:40
+msgid "Everywhere"
+msgstr "Partout"
+
+#: total-seo-tools-demo/src/Admin/SnippetsPage.php:41
+msgid "Front page only"
+msgstr "Page d’accueil uniquement"
+
+#: total-seo-tools-demo/src/Admin/SnippetsPage.php:42
+msgid "Single posts and pages only"
+msgstr "Articles et pages individuels uniquement"
+
+#: total-seo-tools-demo/src/Admin/SnippetsPage.php:43
+msgid "Visitors who are not logged in"
+msgstr "Visiteurs non connectés"
+
+#: total-seo-tools-demo/src/Admin/SnippetsPage.php:44
+msgid "Logged-in users only"
+msgstr "Utilisateurs connectés uniquement"
+
+#: total-seo-tools-demo/src/Admin/SnippetsPage.php:51
+msgid "Snippets can only be managed by administrators who are allowed to edit unfiltered HTML."
+msgstr "Les snippets ne peuvent être gérés que par des administrateurs autorisés à modifier du HTML non filtré."
+
+#: total-seo-tools-demo/src/Admin/SnippetsPage.php:60
+msgid "TSEO_SNIPPETS_OFF is defined in wp-config.php: no snippet runs."
+msgstr "TSEO_SNIPPETS_OFF est défini dans wp-config.php : aucun snippet ne s’exécute."
+
+#: total-seo-tools-demo/src/Admin/SnippetsPage.php:62
+msgid "PHP is checked for syntax before it can be switched on, runs inside a safety net, and a snippet that causes an error is switched off automatically. If you ever lock yourself out, add define( 'TSEO_SNIPPETS_OFF', true ); to wp-config.php to stop all snippets. Only add code you understand and trust."
+msgstr "Le PHP est vérifié avant de pouvoir être activé, s’exécute dans un filet de sécurité et un snippet qui provoque une erreur est désactivé automatiquement. Si tu te retrouves bloqué, ajoute define( 'TSEO_SNIPPETS_OFF', true ); dans wp-config.php pour arrêter tous les snippets. N’ajoute que du code que tu comprends et en lequel tu as confiance."
+
+#: total-seo-tools-demo/src/Admin/SnippetsPage.php:64
+msgid "Your snippets"
+msgstr "Tes snippets"
+
+#: total-seo-tools-demo/src/Admin/SnippetsPage.php:66
+msgid "Nothing yet."
+msgstr "Rien pour l’instant."
+
+#: total-seo-tools-demo/src/Admin/SnippetsPage.php:68 total-seo-tools-demo/src/Admin/SnippetsPage.php:86 total-seo-tools-demo/src/Admin/ToolsPage.php:247 total-seo-tools-demo/src/Admin/ToolsPage.php:262
+msgid "Name"
+msgstr "Nom"
+
+#: total-seo-tools-demo/src/Admin/SnippetsPage.php:68 total-seo-tools-demo/src/Admin/SnippetsPage.php:87
+msgid "Type"
+msgstr "Type"
+
+#: total-seo-tools-demo/src/Admin/SnippetsPage.php:68 total-seo-tools-demo/src/Admin/ToolsPage.php:247 total-seo-tools-demo/src/Admin/ToolsPage.php:263
+msgid "Where"
+msgstr "Où"
+
+#: total-seo-tools-demo/src/Admin/SnippetsPage.php:68 total-seo-tools-demo/src/Admin/SnippetsPage.php:103
+msgid "Status"
+msgstr "Statut"
+
+#: total-seo-tools-demo/src/Admin/SnippetsPage.php:73
+msgid "On"
+msgstr "Activé"
+
+#: total-seo-tools-demo/src/Admin/SnippetsPage.php:73
+msgid "Off"
+msgstr "Désactivé"
+
+#: total-seo-tools-demo/src/Admin/SnippetsPage.php:74
+msgid "Turn off"
+msgstr "Désactiver"
+
+#: total-seo-tools-demo/src/Admin/SnippetsPage.php:74 total-seo-tools-demo/src/Admin/SnippetsPage.php:103
+msgid "Turn on"
+msgstr "Activer"
+
+#: total-seo-tools-demo/src/Admin/SnippetsPage.php:75 total-seo-tools-demo/src/Admin/ToolsPage.php:251
+msgid "Edit"
+msgstr "Modifier"
+
+#: total-seo-tools-demo/src/Admin/SnippetsPage.php:76 total-seo-tools-demo/src/Admin/ToolsPage.php:251
+msgid "Delete this snippet?"
+msgstr "Supprimer cet extrait ?"
+
+#: total-seo-tools-demo/src/Admin/SnippetsPage.php:76 total-seo-tools-demo/src/Admin/ToolsPage.php:251
+msgid "Delete"
+msgstr "Supprimer"
+
+#: total-seo-tools-demo/src/Admin/SnippetsPage.php:82 total-seo-tools-demo/src/Admin/ToolsPage.php:256
+msgid "Edit snippet"
+msgstr "Modifier l’extrait"
+
+#: total-seo-tools-demo/src/Admin/SnippetsPage.php:82
+msgid "Add snippet"
+msgstr "Ajouter un snippet"
+
+#: total-seo-tools-demo/src/Admin/SnippetsPage.php:99
+msgid "The last choice (who sees it) applies to header, footer and body snippets."
+msgstr "Le dernier choix (qui le voit) s’applique aux snippets d’en-tête, de pied de page et de body."
+
+#: total-seo-tools-demo/src/Admin/SnippetsPage.php:100 total-seo-tools-demo/src/Admin/ToolsPage.php:269
+msgid "Code"
+msgstr "Code"
+
+#: total-seo-tools-demo/src/Admin/SnippetsPage.php:100
+msgid "PHP: write it without the opening <?php tag."
+msgstr "PHP : écris-le sans la balise d’ouverture <?php."
+
+#: total-seo-tools-demo/src/Admin/SnippetsPage.php:101
+msgid "Order"
+msgstr "Ordre"
+
+#: total-seo-tools-demo/src/Admin/SnippetsPage.php:101
+msgid "Lower numbers run first."
+msgstr "Les nombres les plus bas s’exécutent en premier."
+
+#: total-seo-tools-demo/src/Admin/SnippetsPage.php:102
+msgid "Note"
+msgstr "Note"
+
+#: total-seo-tools-demo/src/Admin/SnippetsPage.php:105 total-seo-tools-demo/src/Admin/ToolsPage.php:271
+msgid "Save snippet"
+msgstr "Enregistrer l’extrait"
+
+#: total-seo-tools-demo/src/Admin/SnippetsPage.php:119 total-seo-tools-demo/src/Admin/ToolsPage.php:20 total-seo-tools-demo/src/Admin/ToolsPage.php:225 total-seo-tools-demo/src/Modules/Duplicate/Duplicate.php:33
+msgid "You are not allowed to do this."
+msgstr "Vous n’êtes pas autorisé à effectuer cette action."
+
+#: total-seo-tools-demo/src/Admin/SnippetsPage.php:147
+msgid "Untitled"
+msgstr "Sans titre"
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:60
+msgid "Snippet saved."
+msgstr "Extrait enregistré."
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:70
+msgid "Deleted."
+msgstr "Supprimé."
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:93 total-seo-tools-demo/src/Pkg/Tools.php:213
+msgid "Security"
+msgstr "Sécurité"
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:94
+msgid "Hide the WordPress version"
+msgstr "Masquer la version de WordPress"
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:94
+msgid "Removes the generator tag and the WordPress version from CSS and JS addresses. Plugin and theme versions are kept so browsers still refresh updated files."
+msgstr "Supprime la balise generator et la version de WordPress des adresses CSS et JS. Les versions des plugins et des thèmes sont conservées afin que les navigateurs actualisent les fichiers mis à jour."
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:95
+msgid "Hide the user list from visitors"
+msgstr "Masquer la liste des utilisateurs aux visiteurs"
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:95
+msgid "Blocks /wp-json/wp/v2/users for people who are not logged in, so nobody can read your login names."
+msgstr "Bloque /wp-json/wp/v2/users pour les personnes non connectées, afin que personne ne puisse lire vos identifiants de connexion."
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:96
+msgid "Block user enumeration by ?author=1"
+msgstr "Bloquer l’énumération des utilisateurs par ?author=1"
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:96
+msgid "Redirects those addresses to the home page instead of revealing the author URL."
+msgstr "Redirige ces adresses vers la page d’accueil au lieu de révéler l’URL de l’auteur."
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:97
+msgid "Generic login error message"
+msgstr "Message d’erreur de connexion générique"
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:97
+msgid "Does not say whether the user name or the password was wrong."
+msgstr "Ne précise pas si c’est le nom d’utilisateur ou le mot de passe qui était incorrect."
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:98
+msgid "Close XML-RPC"
+msgstr "Fermer XML-RPC"
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:98
+msgid "Answers xmlrpc.php with an error before WordPress loads, so attacks cost almost nothing. Do not enable it if you use Jetpack or the WordPress mobile app."
+msgstr "Répond à xmlrpc.php par une erreur avant le chargement de WordPress, de sorte que les attaques ne coûtent presque rien. Ne l’activez pas si vous utilisez Jetpack ou l’application mobile WordPress."
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:101
+msgid "Firewall"
+msgstr "Pare-feu"
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:101
+msgid "Checks only the address and the browser name of each request, before WordPress builds the page. It cannot see form contents, so it is a first filter, not a replacement for a server firewall."
+msgstr "Vérifie uniquement l’adresse et le nom du navigateur de chaque requête, avant que WordPress ne construise la page. Il ne voit pas le contenu des formulaires : c’est un premier filtre, pas un remplacement d’un pare-feu serveur."
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:102
+msgid "Block known attack tools (sqlmap, nikto, wpscan…)"
+msgstr "Bloquer les outils d’attaque connus (sqlmap, nikto, wpscan…)"
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:103
+msgid "Block addresses with SQL, script, file-access or code patterns"
+msgstr "Bloquer les adresses contenant des motifs SQL, de script, d’accès aux fichiers ou de code"
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:104
+msgid "Limit requests per visitor"
+msgstr "Limiter les requêtes par visiteur"
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:104
+msgid "Counts page requests of visitors who are not logged in (one small database write each, or memory if you use an object cache)."
+msgstr "Compte les requêtes de pages des visiteurs non connectés (une petite écriture en base de données par requête, ou la mémoire si vous utilisez un cache d’objets)."
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:105
+msgid "Requests allowed per minute"
+msgstr "Requêtes autorisées par minute"
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:106
+msgid "Never block these IP addresses"
+msgstr "Ne jamais bloquer ces adresses IP"
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:110
+msgid "When"
+msgstr "Quand"
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:110
+msgid "Reason"
+msgstr "Motif"
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:110
+msgid "Address"
+msgstr "Adresse"
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:118
+msgid "Security headers"
+msgstr "En-têtes de sécurité"
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:118
+msgid "Each header is sent only if you set it. Test your site after each change: a strict content policy can block scripts, fonts or images."
+msgstr "Chaque en-tête n’est envoyé que si vous le définissez. Testez votre site après chaque modification : une politique de contenu stricte peut bloquer des scripts, des polices ou des images."
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:119
+msgid "Force HTTPS in browsers (HSTS, 1 year)"
+msgstr "Forcer HTTPS dans les navigateurs (HSTS, 1 an)"
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:119
+msgid "Only sent over HTTPS. Turn it on only when the whole site works over HTTPS."
+msgstr "Envoyé uniquement en HTTPS. Activez-le seulement lorsque tout le site fonctionne en HTTPS."
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:120
+msgid "Stop browsers from guessing file types (nosniff)"
+msgstr "Empêcher les navigateurs de deviner le type de fichier (nosniff)"
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:121
+msgid "Allow your pages to be shown inside frames"
+msgstr "Autoriser l’affichage de vos pages dans des cadres"
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:122 total-seo-tools-demo/src/Admin/ToolsPage.php:126
+msgid "Do not set"
+msgstr "Ne pas définir"
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:122
+msgid "Only on this site"
+msgstr "Uniquement sur ce site"
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:122
+msgid "Never"
+msgstr "Jamais"
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:125
+msgid "Referrer policy"
+msgstr "Politique de référent (Referrer)"
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:130
+msgid "Permissions policy"
+msgstr "Politique de permissions"
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:130
+msgid "Example: camera=(), microphone=(), geolocation=()"
+msgstr "Exemple : camera=(), microphone=(), geolocation=()"
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:131
+msgid "Content security policy"
+msgstr "Politique de sécurité du contenu"
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:131
+msgid "Advanced. Leave empty unless you know the policy your site needs."
+msgstr "Avancé. Laissez vide, sauf si vous connaissez la politique dont votre site a besoin."
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:134
+msgid "Comments and revisions"
+msgstr "Commentaires et révisions"
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:135
+msgid "Turn off comments everywhere"
+msgstr "Désactiver les commentaires partout"
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:135
+msgid "Closes comments and pings on all content, removes the Comments menu, the admin bar item and the REST endpoint. Existing comments stay in the database."
+msgstr "Ferme les commentaires et les pings sur tous les contenus, supprime le menu Commentaires, l’élément de la barre d’administration et le point de terminaison REST. Les commentaires existants restent dans la base de données."
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:136
+msgid "Also hide the comments that already exist"
+msgstr "Masquer aussi les commentaires déjà existants"
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:137
+msgid "Turn off pingbacks and trackbacks only"
+msgstr "Désactiver uniquement les pingbacks et les trackbacks"
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:137
+msgid "Comments stay as they are."
+msgstr "Les commentaires restent tels quels."
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:138
+msgid "Revisions kept per post"
+msgstr "Révisions conservées par article"
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:138
+msgid "WordPress default"
+msgstr "Valeur par défaut de WordPress"
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:138
+msgid "Empty keeps the WordPress default (unlimited). 0 turns revisions off. Old revisions are removed with the database cleaner."
+msgstr "Vide, la valeur par défaut de WordPress est conservée (illimité). 0 désactive les révisions. Les anciennes révisions sont supprimées avec le nettoyeur de base de données."
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:140
+msgid "Maintenance mode"
+msgstr "Mode maintenance"
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:141
+msgid "Put the site in maintenance mode"
+msgstr "Mettre le site en mode maintenance"
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:141
+msgid "Visitors see a \"back soon\" page with the correct 503 status, so search engines understand it is temporary and do not drop your pages. Administrators (and the IPs below) still see the real site."
+msgstr "Les visiteurs voient une page « bientôt de retour » avec le bon statut 503, afin que les moteurs de recherche comprennent qu’il est temporaire et ne retirent pas vos pages. Les administrateurs (et les adresses IP ci-dessous) voient toujours le vrai site."
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:142
+msgid "Response to visitors"
+msgstr "Réponse aux visiteurs"
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:142
+msgid "503 (temporary, best for search engines)"
+msgstr "503 (temporaire, idéal pour les moteurs de recherche)"
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:142
+msgid "200 (normal page with a notice)"
+msgstr "200 (page normale avec un avis)"
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:144
+msgid "Title"
+msgstr "Titre"
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:144 total-seo-tools-demo/src/Modules/Tools/Tools.php:197
+msgid "Back soon"
+msgstr "Bientôt de retour"
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:145
+msgid "Message"
+msgstr "Message"
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:146
+msgid "Allowed IP addresses"
+msgstr "Adresses IP autorisées"
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:146
+msgid "Separated by spaces, commas or new lines. They can see the site without logging in."
+msgstr "Séparées par des espaces, des virgules ou des retours à la ligne. Elles peuvent voir le site sans se connecter."
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:148
+msgid "Tracking and verification"
+msgstr "Suivi et vérification"
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:149
+msgid "Only the IDs are needed. Use Tag Manager, or Analytics and Pixel separately: using both for the same tags counts visits twice. Remember that in many countries visitors must accept cookies before these tags load."
+msgstr "Seuls les identifiants sont nécessaires. Utilisez Tag Manager, ou Analytics et Pixel séparément : utiliser les deux pour les mêmes balises compte les visites en double. N’oubliez pas que, dans de nombreux pays, les visiteurs doivent accepter les cookies avant le chargement de ces balises."
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:150
+msgid "Google Tag Manager ID"
+msgstr "ID Google Tag Manager"
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:151
+msgid "Google Analytics 4 measurement ID"
+msgstr "ID de mesure Google Analytics 4"
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:152
+msgid "Google Ads conversion ID"
+msgstr "ID de conversion Google Ads"
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:152
+msgid "Loads the Google tag for Ads remarketing and conversions. Counted as marketing: with the cookie banner it only loads after the visitor accepts marketing."
+msgstr "Charge la balise Google pour le remarketing et les conversions Ads. Comptée comme marketing : avec le bandeau de cookies, elle ne se charge qu'après acceptation du marketing par le visiteur."
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:153
+msgid "Google Ads purchase conversion label"
+msgstr "Étiquette de conversion d’achat Google Ads"
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:153
+msgid "The part after the slash in the conversion tag, for example AbC-D_efG-h12345. With it, every completed order is reported to Google Ads with its value."
+msgstr "La partie après la barre oblique dans la balise de conversion, par exemple AbC-D_efG-h12345. Avec elle, chaque commande terminée est signalée à Google Ads avec sa valeur."
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:154
+msgid "AdSense publisher ID"
+msgstr "ID éditeur AdSense"
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:154
+msgid "Loads the AdSense Auto ads script. Counted as marketing, like Ads. The ads.txt file is served for you at /ads.txt unless a real file exists."
+msgstr "Charge le script des annonces automatiques AdSense. Compté comme marketing, comme Ads. Le fichier ads.txt est servi automatiquement sur /ads.txt sauf s'il existe un vrai fichier."
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:155
+msgid "Facebook Pixel ID"
+msgstr "ID Facebook Pixel"
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:156
+msgid "Search Console verification code"
+msgstr "Code de vérification Search Console"
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:156
+msgid "Only the content value of the HTML tag method, not the whole tag."
+msgstr "Uniquement la valeur content de la méthode de la balise HTML, pas la balise entière."
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:157
+msgid "Bing Webmaster verification code"
+msgstr "Code de vérification Bing Webmaster"
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:158
+msgid "Load only if this cookie exists"
+msgstr "Charger uniquement si ce cookie existe"
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:158
+msgid "Optional. The name of the cookie your cookie banner sets when the visitor accepts. Works with the page cache because the check runs in the browser."
+msgstr "Facultatif. Le nom du cookie que votre bandeau de cookies définit lorsque le visiteur accepte. Fonctionne avec le cache de pages, car la vérification s’exécute dans le navigateur."
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:159
+msgid "Options"
+msgstr "Options"
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:160
+msgid "Load tags after the first interaction"
+msgstr "Charger les balises après la première interaction"
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:160
+msgid "Keeps them out of the initial load, which helps Core Web Vitals. Visits without any interaction are not counted."
+msgstr "Les exclut du chargement initial, ce qui aide les Core Web Vitals. Les visites sans aucune interaction ne sont pas comptabilisées."
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:161
+msgid "Shop events for Meta, Analytics and Ads (view product, add to cart, checkout, purchase)"
+msgstr "Événements de la boutique pour Meta, Analytics et Ads (voir un produit, ajout au panier, commande, achat)"
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:161
+msgid "Only with WooCommerce. They follow the same cookie consent as the tags. Meta Ads and Instagram use the same Pixel ID as above."
+msgstr "Uniquement avec WooCommerce. Ils suivent le même consentement aux cookies que les balises. Meta Ads et Instagram utilisent le même ID de Pixel que ci-dessus."
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:162
+msgid "Do not track logged-in editors"
+msgstr "Ne pas suivre les éditeurs connectés"
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:165
+msgid "Login protection"
+msgstr "Protection de la connexion"
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:165
+msgid "Locks an IP address after repeated failed logins. Nothing is stored in the database tables and nothing runs in the background."
+msgstr "Bloque une adresse IP après plusieurs échecs de connexion. Rien n’est stocké dans les tables de la base de données et rien ne s’exécute en arrière-plan."
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:165
+msgid "Failed attempts allowed"
+msgstr "Tentatives échouées autorisées"
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:165
+msgid "Lock duration (minutes)"
+msgstr "Durée du blocage (minutes)"
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:166
+msgid "Never lock these IPs"
+msgstr "Ne jamais bloquer ces adresses IP"
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:166
+msgid "Proxy"
+msgstr "Proxy"
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:167
+msgid "My site is behind a proxy or CDN (Cloudflare…): read the visitor IP from its header"
+msgstr "Mon site est derrière un proxy ou un CDN (Cloudflare…) : lire l’adresse IP du visiteur depuis son en-tête"
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:167
+msgid "Leave it off if you are not sure: otherwise anyone could fake their IP."
+msgstr "Laissez désactivé si vous avez un doute : sinon n’importe qui pourrait falsifier son adresse IP."
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:181
+msgid "WordPress file check"
+msgstr "Vérification des fichiers WordPress"
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:181
+msgid "Compares the core files with the official ones from wordpress.org to spot changed, missing or unknown files. Runs only when you press the button."
+msgstr "Compare les fichiers du cœur avec les fichiers officiels de wordpress.org pour repérer les fichiers modifiés, manquants ou inconnus. Ne s’exécute que lorsque vous cliquez sur le bouton."
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:182
+msgid "Check core files"
+msgstr "Vérifier les fichiers du cœur"
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:188
+msgid "%1$d files checked against WordPress %2$s on %3$s."
+msgstr "%1$d fichiers vérifiés par rapport à WordPress %2$s le %3$s."
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:189
+msgid "Modified files"
+msgstr "Fichiers modifiés"
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:189
+msgid "Missing files"
+msgstr "Fichiers manquants"
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:189
+msgid "PHP files that are not part of WordPress"
+msgstr "Fichiers PHP ne faisant pas partie de WordPress"
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:202
+msgid "Core files are intact."
+msgstr "Les fichiers du cœur sont intacts."
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:211
+msgid "Recent lockouts"
+msgstr "Blocages récents"
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:216
+msgid "Unlock"
+msgstr "Débloquer"
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:236 total-seo-tools-demo/src/Pkg/Tools.php:206
+msgid "Code snippets"
+msgstr "Extraits de code"
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:236
+msgid "Add HTML, JavaScript or CSS (inside style tags) to the head, the start of the body or the footer, on every page or only where you choose. PHP is not allowed here."
+msgstr "Ajoutez du HTML, du JavaScript ou du CSS (dans des balises style) dans l’en-tête, au début du body ou dans le pied de page, sur toutes les pages ou seulement là où vous le choisissez. Le PHP n’est pas autorisé ici."
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:238
+msgid "Your account is not allowed to save raw code (unfiltered_html)."
+msgstr "Votre compte n’est pas autorisé à enregistrer du code brut (unfiltered_html)."
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:244
+msgid "Head"
+msgstr "En-tête"
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:244
+msgid "Start of body"
+msgstr "Début du body"
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:244
+msgid "Footer"
+msgstr "Pied de page"
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:247 total-seo-tools-demo/src/Admin/ToolsPage.php:267
+msgid "Pages"
+msgstr "Pages"
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:247 total-seo-tools-demo/src/Admin/ToolsPage.php:270
+msgid "Active"
+msgstr "Actif"
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:256
+msgid "New snippet"
+msgstr "Nouvel extrait"
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:267
+msgid "all, home, type:post (a content type) or url:/blog/* (a path, * is a wildcard)."
+msgstr "all, home, type:post (un type de contenu) ou url:/blog/* (un chemin, * est un joker)."
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:268
+msgid "Show to"
+msgstr "Afficher à"
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:268
+msgid "Everyone"
+msgstr "Tout le monde"
+
+#: total-seo-tools-demo/src/Admin/ToolsPage.php:268
+msgid "Only visitors who are not logged in"
+msgstr "Uniquement les visiteurs non connectés"
+
+#: total-seo-tools-demo/src/Demo.php:79
+msgid "Get the full version"
+msgstr "Obtenir la version complète"
+
+#: total-seo-tools-demo/src/Demo.php:81
+msgid "Demo expired: Total SEO is switched off on this site."
+msgstr "Démo expirée : Total SEO est désactivé sur ce site."
+
+#: total-seo-tools-demo/src/Modules/Comments/Comments.php:51
+msgid "Leave this field empty"
+msgstr "Laissez ce champ vide"
+
+#: total-seo-tools-demo/src/Modules/Comments/Comments.php:62
+msgid "Comment not sent"
+msgstr "Commentaire non envoyé"
+
+#: total-seo-tools-demo/src/Modules/Comments/Comments.php:73 total-seo-tools-demo/src/Modules/Comments/Comments.php:92
+msgid "Your comment looks like spam."
+msgstr "Votre commentaire ressemble à du spam."
+
+#: total-seo-tools-demo/src/Modules/Comments/Comments.php:78
+msgid "Please wait a moment and try again."
+msgstr "Patientez un instant et réessayez."
+
+#: total-seo-tools-demo/src/Modules/Comments/Comments.php:83 total-seo-tools-demo/src/Modules/Hardening/Hardening.php:104 total-seo-tools-demo/src/Modules/Hardening/Hardening.php:111 total-seo-tools-demo/src/Modules/Hardening/Hardening.php:118
+msgid "Please complete the security check."
+msgstr "Veuillez effectuer le contrôle de sécurité."
+
+#: total-seo-tools-demo/src/Modules/Comments/Comments.php:87
+msgid "Your comment contains too many links."
+msgstr "Votre commentaire contient trop de liens."
+
+#: total-seo-tools-demo/src/Modules/Comments/Comments.php:99
+msgid "Too many messages from your connection. Please try again later."
+msgstr "Trop de messages depuis votre connexion. Réessayez plus tard."
+
+#: total-seo-tools-demo/src/Modules/Duplicate/Duplicate.php:22
+msgid "Duplicate"
+msgstr "Dupliquer"
+
+#: total-seo-tools-demo/src/Modules/Duplicate/Duplicate.php:40
+#, php-format
+msgid "%s (copy)"
+msgstr "%s (copie)"
+
+#: total-seo-tools-demo/src/Modules/Hardening/Hardening.php:64
+msgid "Incorrect login details."
+msgstr "Identifiants de connexion incorrects."
+
+#: total-seo-tools-demo/src/Modules/Hardening/Hardening.php:82
+#, php-format
+msgid "[%s] Administrator login"
+msgstr "[%s] Connexion d’un administrateur"
+
+#: total-seo-tools-demo/src/Modules/Login/Login.php:56
+msgid "Too many failed attempts. Try again in %d minutes."
+msgstr "Trop de tentatives échouées. Réessayez dans %d minutes."
+
+#: total-seo-tools-demo/src/Modules/Snippets/Snippets.php:140
+msgid "%1$s (line %2$d)"
+msgstr "%1$s (ligne %2$d)"
+
+#: total-seo-tools-demo/src/Modules/Tools/Integrity.php:32
+msgid "Could not get the official file list from wordpress.org."
+msgstr "Impossible d’obtenir la liste officielle des fichiers depuis wordpress.org."
+
+#: total-seo-tools-demo/src/Modules/Tools/Integrity.php:41
+msgid "The check expired. Run it again."
+msgstr "La vérification a expiré. Relancez-la."
+
+#: total-seo-tools-demo/src/Modules/Tools/Integrity.php:57
+msgid "%1$d of %2$d files checked…"
+msgstr "%1$d fichiers sur %2$d vérifiés…"
+
+#: total-seo-tools-demo/src/Modules/Tools/Integrity.php:75
+msgid "Done. Some files need attention."
+msgstr "Terminé. Certains fichiers demandent votre attention."
+
+#: total-seo-tools-demo/src/Modules/Tools/Integrity.php:75
+msgid "Done. Core files are intact."
+msgstr "Terminé. Les fichiers du cœur sont intacts."
+
+#: total-seo-tools-demo/src/Modules/Tools/Tools.php:53
+msgid "The user name or password is not correct."
+msgstr "Le nom d’utilisateur ou le mot de passe est incorrect."
+
+#: total-seo-tools-demo/src/Modules/Tools/Tools.php:173
+msgid "Maintenance mode ON"
+msgstr "Mode maintenance ACTIVÉ"
+
+#: total-seo-tools-demo/src/Modules/Tools/Tools.php:198
+msgid "We are doing some maintenance. Please come back in a few minutes."
+msgstr "Nous effectuons une opération de maintenance. Veuillez revenir dans quelques minutes."
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:182
+msgid "Code snippets: PHP, HTML, JavaScript and CSS you can switch on and off"
+msgstr "Snippets de code : PHP, HTML, JavaScript et CSS que tu peux activer et désactiver"
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:183
+msgid "Two-step login (authenticator app) for users who turn it on in their profile"
+msgstr "Connexion en deux étapes (application d’authentification) pour les utilisateurs qui l’activent dans leur profil"
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:184
+msgid "Email: SMTP, live test and e-mail log with resend"
+msgstr "E-mail : SMTP, test en direct et journal des e-mails avec renvoi"
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:185
+msgid "Login protection (locks an IP after failed attempts)"
+msgstr "Protection de la connexion (bloque une adresse IP après des tentatives échouées)"
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:186
+msgid "Firewall: blocks attack tools and malicious requests"
+msgstr "Pare-feu : bloque les outils d’attaque et les requêtes malveillantes"
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:187
+msgid "Forms: contact forms with anti-spam (honeypot, timing, rate limit, CAPTCHA) and entries"
+msgstr "Formulaires : formulaires de contact avec antispam (honeypot, délai, limite d’envois, CAPTCHA) et messages reçus"
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:188
+msgid "Comment anti-spam (hidden field, timing, links, blocked words, CAPTCHA)"
+msgstr "Anti-spam des commentaires (champ piège, délai, liens, mots bloqués, CAPTCHA)"
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:189
+msgid "Change the login address (hide wp-login.php and wp-admin)"
+msgstr "Changer l’adresse de connexion (masquer wp-login.php et wp-admin)"
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:190
+msgid "Security extras: user name discovery, login alerts, CAPTCHA on login, malware scan"
+msgstr "Sécurité renforcée : découverte des noms d’utilisateur, alertes de connexion, CAPTCHA à la connexion, analyse antimalware"
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:191
+msgid "Admin tools: search and replace in the database, roles, scheduled tasks"
+msgstr "Outils d’administration : recherche et remplacement dans la base de données, rôles, tâches planifiées"
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:192
+msgid "Monitoring: health address for uptime monitors and fatal error alerts"
+msgstr "Surveillance : adresse de santé pour les outils de supervision et alertes d’erreurs fatales"
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:193
+msgid "Marketing: pop-up, top bar, WhatsApp button, newsletter"
+msgstr "Marketing : pop-up, bandeau supérieur, bouton WhatsApp, newsletter"
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:194
+msgid "Custom content types and custom fields"
+msgstr "Types de contenu personnalisés et champs personnalisés"
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:195
+msgid "One-click duplicate for posts, pages and custom post types"
+msgstr "Duplication en un clic pour les articles, pages et types de contenu personnalisés"
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:196
+msgid "Tools: hide WP version, close XML-RPC, maintenance mode, tracking tags, code snippets"
+msgstr "Outils : masquer la version de WP, fermer XML-RPC, mode maintenance, balises de suivi, extraits de code"
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:203
+msgid "Forms"
+msgstr "Formulaires"
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:204
+msgid "Email"
+msgstr "E-mail"
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:205
+msgid "Tools"
+msgstr "Outils"
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:212
+msgid "Comments"
+msgstr "Commentaires"
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:214
+msgid "Admin tools"
+msgstr "Outils d’administration"
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:215 total-seo-tools-demo/src/Pkg/Tools.php:279
+msgid "Monitoring"
+msgstr "Surveillance"
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:216
+msgid "Marketing"
+msgstr "Marketing"
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:217
+msgid "Custom types"
+msgstr "Types personnalisés"
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:226
+msgid "Comment anti-spam"
+msgstr "Anti-spam des commentaires"
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:227
+msgid "Stops spam before it reaches your moderation queue, without sending anything to an outside service."
+msgstr "Bloque le spam avant qu’il n’atteigne votre file de modération, sans rien envoyer à un service externe."
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:229
+msgid "Hidden trap field (bots fill it, people never see it)"
+msgstr "Champ piège masqué (les robots le remplissent, les personnes ne le voient jamais)"
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:230
+msgid "Reject comments sent too fast (signed time check)"
+msgstr "Rejeter les commentaires envoyés trop vite (contrôle horaire signé)"
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:231
+msgid "Minimum seconds to write a comment"
+msgstr "Nombre minimum de secondes pour écrire un commentaire"
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:232
+msgid "Links allowed in a comment"
+msgstr "Liens autorisés dans un commentaire"
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:232
+msgid "More than this and the comment is rejected."
+msgstr "Au-delà de ce nombre, le commentaire est rejeté."
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:233
+msgid "Comments per visitor per hour"
+msgstr "Commentaires par visiteur et par heure"
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:233
+msgid "0 = no limit."
+msgstr "0 = pas de limite."
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:234
+msgid "Blocked words"
+msgstr "Mots bloqués"
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:234
+msgid "One per line. A comment containing any of them is rejected (not case sensitive)."
+msgstr "Un par ligne. Un commentaire contenant l’un d’eux est rejeté (sans distinction de casse)."
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:235
+msgid "Also ask for the CAPTCHA set up in the Security tab"
+msgstr "Demander aussi le CAPTCHA configuré dans l’onglet Sécurité"
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:236
+msgid "Remove the website field (a favourite of spammers)"
+msgstr "Supprimer le champ « site web » (un favori des spammeurs)"
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:237
+msgid "Close comments on posts older than (days)"
+msgstr "Fermer les commentaires sur les articles de plus de (jours)"
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:237
+msgid "0 = never."
+msgstr "0 = jamais."
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:244
+msgid "Login address"
+msgstr "Adresse de connexion"
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:245
+msgid "Moves the login page to an address only you know. The usual wp-login.php and wp-admin stop answering for visitors who are not logged in. Write the new address down: if you forget it, add define( 'TSEO_LOGIN_URL_OFF', true ); to wp-config.php to turn this off."
+msgstr "Déplace la page de connexion vers une adresse que vous seul connaissez. Les adresses habituelles wp-login.php et wp-admin ne répondent plus aux visiteurs non connectés. Notez bien la nouvelle adresse : si vous l’oubliez, ajoutez define( 'TSEO_LOGIN_URL_OFF', true ); à wp-config.php pour désactiver cette fonction."
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:247
+msgid "New login address"
+msgstr "Nouvelle adresse de connexion"
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:247
+msgid "Letters, numbers and dashes. Empty = feature off."
+msgstr "Lettres, chiffres et tirets. Vide = fonction désactivée."
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:248
+msgid "Old addresses show"
+msgstr "Les anciennes adresses affichent"
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:248
+msgid "A \"page not found\" error"
+msgstr "Une erreur « page introuvable »"
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:248
+msgid "The home page"
+msgstr "La page d’accueil"
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:253
+msgid "Hardening"
+msgstr "Renforcement"
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:255
+msgid "Block user name discovery (?author=1 and similar)"
+msgstr "Bloquer la découverte des noms d’utilisateur (?author=1 et similaires)"
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:256
+msgid "Hide the user list from the REST API for visitors"
+msgstr "Masquer la liste des utilisateurs dans l’API REST pour les visiteurs"
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:257
+msgid "Same message for a wrong user or a wrong password"
+msgstr "Même message pour un utilisateur incorrect ou un mot de passe incorrect"
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:258
+msgid "E-mail the site administrator when an administrator logs in"
+msgstr "Envoyer un e-mail à l’administrateur du site lorsqu’un administrateur se connecte"
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:259
+msgid "Turn off the theme and plugin file editor"
+msgstr "Désactiver l’éditeur de fichiers des thèmes et des extensions"
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:260
+msgid "Turn off application passwords"
+msgstr "Désactiver les mots de passe d’application"
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:265
+msgid "CAPTCHA"
+msgstr "CAPTCHA"
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:266
+msgid "Turnstile and hCaptcha are free and do not track visitors. Create the keys in the provider's dashboard. The same keys serve comments and, if you want, login screens."
+msgstr "Turnstile et hCaptcha sont gratuits et ne pistent pas les visiteurs. Créez les clés dans le tableau de bord du fournisseur. Les mêmes clés servent pour les commentaires et, si vous le souhaitez, pour les écrans de connexion."
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:268
+msgid "Service"
+msgstr "Service"
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:268
+msgid "None"
+msgstr "Aucun"
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:269
+msgid "Site key"
+msgstr "Clé du site"
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:270
+msgid "Secret key"
+msgstr "Clé secrète"
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:270
+msgid "Leave empty to keep the saved key."
+msgstr "Laissez vide pour conserver la clé enregistrée."
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:271
+msgid "Ask on the login form"
+msgstr "Demander sur le formulaire de connexion"
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:272
+msgid "Ask on the registration form"
+msgstr "Demander sur le formulaire d’inscription"
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:273
+msgid "Ask on the password reset form"
+msgstr "Demander sur le formulaire de réinitialisation du mot de passe"
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:281
+msgid "Health address for uptime monitors (UptimeRobot, Better Stack…)"
+msgstr "Adresse de santé pour les outils de supervision (UptimeRobot, Better Stack…)"
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:281
+msgid "Answers \"ok\" in a few milliseconds without loading your theme."
+msgstr "Répond « ok » en quelques millisecondes sans charger votre thème."
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:282
+msgid "Record fatal PHP errors and e-mail them (once per hour)"
+msgstr "Enregistrer les erreurs PHP fatales et les envoyer par e-mail (une fois par heure)"
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:283
+msgid "Send alerts to"
+msgstr "Envoyer les alertes à"
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:283
+msgid "Empty uses the site administrator."
+msgstr "Vide : l’administrateur du site est utilisé."
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:289
+msgid "Pop-up"
+msgstr "Pop-up"
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:291
+msgid "Show a pop-up"
+msgstr "Afficher un pop-up"
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:292
+msgid "Content (HTML allowed)"
+msgstr "Contenu (HTML autorisé)"
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:292
+msgid "You can place a newsletter form with [tseo_newsletter]."
+msgstr "Vous pouvez placer un formulaire de newsletter avec [tseo_newsletter]."
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:293
+msgid "Button text (optional)"
+msgstr "Texte du bouton (facultatif)"
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:294
+msgid "Button address"
+msgstr "Adresse du bouton"
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:295
+msgid "Show it"
+msgstr "L’afficher"
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:295
+msgid "After some seconds"
+msgstr "Après quelques secondes"
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:295
+msgid "After scrolling"
+msgstr "Après défilement"
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:295
+msgid "When the visitor is about to leave"
+msgstr "Lorsque le visiteur s’apprête à partir"
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:296
+msgid "Seconds"
+msgstr "Secondes"
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:297
+msgid "Scroll percentage"
+msgstr "Pourcentage de défilement"
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:298
+msgid "Do not show it again for (days) once closed"
+msgstr "Ne plus l’afficher pendant (jours) après fermeture"
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:299
+msgid "Only on the home page"
+msgstr "Uniquement sur la page d’accueil"
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:303
+msgid "Top bar"
+msgstr "Bandeau supérieur"
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:305
+msgid "Show an announcement bar at the top"
+msgstr "Afficher un bandeau d’annonce en haut"
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:306
+msgid "Text"
+msgstr "Texte"
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:307
+msgid "Link (optional)"
+msgstr "Lien (facultatif)"
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:308
+msgid "Background"
+msgstr "Arrière-plan"
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:309
+msgid "Text colour"
+msgstr "Couleur du texte"
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:310
+msgid "Let visitors close it"
+msgstr "Permettre aux visiteurs de le fermer"
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:314
+msgid "WhatsApp button"
+msgstr "Bouton WhatsApp"
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:316
+msgid "Show a floating WhatsApp button"
+msgstr "Afficher un bouton WhatsApp flottant"
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:317
+msgid "Phone number with country code"
+msgstr "Numéro de téléphone avec indicatif du pays"
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:317
+msgid "For example 34600111222 (digits only)."
+msgstr "Par exemple 33612345678 (chiffres uniquement)."
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:318
+msgid "First message (optional)"
+msgstr "Premier message (facultatif)"
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:319
+msgid "Button colour"
+msgstr "Couleur du bouton"
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:320
+msgid "Own icon or image (optional)"
+msgstr "Icône ou image personnalisée (facultatif)"
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:320
+msgid "Address of an image (PNG, SVG, WebP) from your media library. Empty uses the WhatsApp icon."
+msgstr "Adresse d’une image (PNG, SVG, WebP) de votre médiathèque. Vide = l’icône WhatsApp est utilisée."
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:321
+msgid "Size in pixels"
+msgstr "Taille en pixels"
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:322
+msgid "Accessible text and tooltip (optional)"
+msgstr "Texte accessible et infobulle (facultatif)"
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:323
+msgid "Position"
+msgstr "Position"
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:323
+msgid "Bottom right"
+msgstr "En bas à droite"
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:323
+msgid "Bottom left"
+msgstr "En bas à gauche"
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:327
+msgid "Newsletter"
+msgstr "Newsletter"
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:328
+msgid "The shortcode [tseo_newsletter] shows an e-mail field with the same anti-spam as the forms. Subscribers appear in the Forms tab, where you can export them."
+msgstr "Le shortcode [tseo_newsletter] affiche un champ e-mail avec le même anti-spam que les formulaires. Les abonnés apparaissent dans l’onglet Formulaires, où vous pouvez les exporter."
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:330
+msgid "E-mail me each new subscriber at (optional)"
+msgstr "M’envoyer un e-mail pour chaque nouvel abonné à (facultatif)"
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:336
+msgid "Custom content types"
+msgstr "Types de contenu personnalisés"
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:337
+msgid "One per line: slug | Singular | Plural | icon (a dashicons name, optional) | options (optional: hierarchical, norest, noarchive). Example: project | Project | Projects | portfolio"
+msgstr "Un par ligne : slug | Singulier | Pluriel | icône (un nom dashicons, facultatif) | options (facultatif : hierarchical, norest, noarchive). Exemple : project | Projet | Projets | portfolio"
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:339
+msgid "Types"
+msgstr "Types"
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:343
+msgid "Custom fields"
+msgstr "Champs personnalisés"
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:344
+msgid "One per line: content type | key | Label | type (text, textarea, number, url, email, date, image, select, checkbox) | options for select, separated by commas. Print a value with [tseo_field key=\"price\"] or tseo_field( 'price' ) in a template."
+msgstr "Un par ligne : type de contenu | clé | Libellé | type (text, textarea, number, url, email, date, image, select, checkbox) | options pour select, séparées par des virgules. Affichez une valeur avec [tseo_field key=\"price\"] ou tseo_field( 'price' ) dans un modèle."
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:346
+msgid "Fields"
+msgstr "Champs"
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:429
+msgid "Saved, but the PHP has a syntax error, so the snippet stays off. The error is shown in the list."
+msgstr "Enregistré, mais le PHP contient une erreur de syntaxe : le snippet reste désactivé. L’erreur s’affiche dans la liste."
+
+#: total-seo-tools-demo/src/Pkg/Tools.php:430
+msgid "You have reached the limit of 100 snippets."
+msgstr "Tu as atteint la limite de 100 snippets."
+
+#: total-seo-tools-demo/src/Demo.php:85
+#, php-format
+msgid "Total SEO demo: %d day left."
+msgid_plural "Total SEO demo: %d days left."
+msgstr[0] "Démo de Total SEO : %d jour restant."
+msgstr[1] "Démo de Total SEO : %d jours restants."
+
